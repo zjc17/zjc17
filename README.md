@@ -12,7 +12,6 @@ Backend engineer based in Fukuoka, Japan. I build Go services that stay boring u
 
 | Project | What it is |
 | --- | --- |
-| [cook.zhangjc.tech](https://github.com/zjc17/cook.zhangjc.tech) | A practical home-cooking recipe site (TypeScript) |
 | [pprof-web](https://github.com/zjc17/pprof-web) | A small, easy-to-use web UI for Go pprof profiles. Runs on Docker, x86, ARM and macOS ([demo](https://pprof.gotool.tech)) |
 | [exif-web](https://github.com/zjc17/exif-web) | A lightweight EXIF analysis backend in Go with a REST API and web UI ([demo](https://exif.gotool.tech)) |
 | [mgcache](https://github.com/zjc17/mgcache) | Multi-layer cache library for Go |
